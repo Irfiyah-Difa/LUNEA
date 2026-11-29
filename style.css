@@ -45,7 +45,7 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{color:var(--gold2);opacity:1}
 .coll .btn{align-self:flex-start}
 .story{padding:96px 0}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.poster{aspect-ratio:4/5;background:url(images/poster.jpg) center/cover;border:1px solid var(--gold);border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.poster{aspect-ratio:4/5;background:url(poster.jpg) center/cover;border:1px solid var(--gold);border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
 .story h2{color:var(--blush)}
 .chars{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:40px;border-top:1px solid var(--line)}
 .chars div{padding:22px 18px 0 0}
